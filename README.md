@@ -41,12 +41,16 @@ Minha rotina atualmente está concentrada em três objetivos principais:
 ![PHP](https://img.shields.io/badge/PHP-1a1a1a?style=for-the-badge&logo=php&logoColor=ffffff)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1a1a1a?style=for-the-badge&logo=javascript&logoColor=ffffff)
 ![Python](https://img.shields.io/badge/Python-1a1a1a?style=for-the-badge&logo=python&logoColor=ffffff)
+![C#](https://img.shields.io/badge/C%23-1a1a1a?style=for-the-badge&logo=csharp&logoColor=ffffff)
+![Kotlin](https://img.shields.io/badge/Kotlin-1a1a1a?style=for-the-badge&logo=kotlin&logoColor=ffffff)
+
 
 ### Frameworks
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-1a1a1a?style=for-the-badge&logo=springboot&logoColor=ffffff)
 ![Laravel](https://img.shields.io/badge/Laravel-1a1a1a?style=for-the-badge&logo=laravel&logoColor=ffffff)
 ![React](https://img.shields.io/badge/React-1a1a1a?style=for-the-badge&logo=react&logoColor=ffffff)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-1a1a1a?style=for-the-badge&logo=jetpackcompose&logoColor=ffffff)
 
 ### Banco de Dados
 
@@ -72,7 +76,6 @@ Minha rotina atualmente está concentrada em três objetivos principais:
 # Atualmente
 
 - 🎓 Técnico em Desenvolvimento de Sistemas — SENAI Anchieta
-- 📚 Estudando Engenharia de Software para ingresso na faculdade
 - 🌎 Aprimorando meu inglês para oportunidades internacionais
 - 💻 Construindo projetos Full Stack para meu portfólio
 - 🚀 Em busca da minha primeira oportunidade como Desenvolvedor
